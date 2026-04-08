@@ -41,7 +41,7 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 - Low-Value (2% revenue): Design re-engagement campaigns and price-sensitive promotions to increase purchase frequency
 
 ### 2. Customer Revenue by Cohort
-**🖥️ Query**: [2_cohort_analysis.sql](2_cohort_analysis.sql)
+**🖥️ Query**: [2_Cohort_Analysis.sql](2_cohort_analysis.sql)
 
 - Tracked revenue and customer count per cohorts
 - Cohorts were grouped by year of first purchase
