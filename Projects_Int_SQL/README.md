@@ -49,7 +49,6 @@ Analysis of customer behavior, retention, and lifetime value for an e-commerce c
 
 **📈 Visualization:**
 
-> ⚠️ Note: This only includes 2 charts. 
 
 Customer Revenue by Cohort (Adjusted for time in market) - First Purchase Date 
 
